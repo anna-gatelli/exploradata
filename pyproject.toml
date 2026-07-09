@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exploradata"
+version = "0.1.0"
+description = "Ferramentas simples e composáveis para exploração de DataFrames (EDA)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anna Gatelli", email = "anna.gatelli@bateleur.com.br" }]
+keywords = ["eda", "pandas", "data-exploration", "data-quality"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "pandas>=1.5",
+    "numpy>=1.23",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/anna-gatelli/exploradata"
+
+[tool.setuptools.packages.find]
+where = ["src"]
