@@ -7,7 +7,7 @@ Todas as funções **retornam DataFrames** — dá para filtrar, ordenar, export
 ## Instalação
 
 ```bash
-pip install git+https://github.com/anna-gatelli/exploradata.git
+pip install exploradata
 ```
 
 Ou, para desenvolvimento local:
